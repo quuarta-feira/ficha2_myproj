@@ -1,0 +1,1 @@
+Exemplo dois de ficheiro text inserido a partir do git bach
